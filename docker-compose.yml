@@ -1,0 +1,24 @@
+services:
+  api:
+    build: .
+    container_name: healthmonitor-backend
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - API_KEY=${API_KEY:-change-me}
+      - DB_PATH=/data/sessions.db
+      - DATABASE_URL=${DATABASE_URL:-}
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY:-}
+      - ADK_MODEL=${ADK_MODEL:-gemini-2.5-flash}
+      - GOOGLE_GENAI_USE_VERTEXAI=${GOOGLE_GENAI_USE_VERTEXAI:-}
+      - GOOGLE_CLOUD_PROJECT=${GOOGLE_CLOUD_PROJECT:-}
+      - GOOGLE_CLOUD_LOCATION=${GOOGLE_CLOUD_LOCATION:-}
+    volumes:
+      - healthmonitor_data:/data
+
+volumes:
+  healthmonitor_data:
+    # Named volume, managed by Docker — this is what makes patient history
+    # survive `docker compose down`, container rebuilds, and host reboots.
+    # To fully wipe patient data: `docker compose down -v`.

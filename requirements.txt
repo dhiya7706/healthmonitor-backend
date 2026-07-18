@@ -1,0 +1,17 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+sqlalchemy==2.0.36
+pydantic==2.10.3
+psycopg2-binary==2.9.10  # Postgres driver, used only when DATABASE_URL is set (cloud deploys)
+
+# Multi-agent orchestration (ClassificationAgent, GuidanceRagAgent,
+# NotificationAgent, HealthOrchestratorAgent — see app/agents/).
+# Optional at runtime: if these aren't installed, or GOOGLE_API_KEY isn't
+# set, /api/agents/analyze automatically degrades to a deterministic,
+# dependency-free fallback (see app/agents/orchestrator.py) rather than
+# failing the request.
+# Pin these to whatever is current on PyPI when you install
+# (`pip install google-adk google-genai` and re-freeze) — check
+# https://pypi.org/project/google-adk/ for the latest version.
+google-adk
+google-genai

@@ -1,0 +1,304 @@
+[
+  {
+    "id": "karela",
+    "icon": "🌿",
+    "name": "Bitter Melon (Karela)",
+    "sanskrit": "Momordica charantia",
+    "benefit": "Plant insulin — activates AMPK pathway to lower fasting glucose",
+    "description_template": "Contains polypeptide-p and charantin that activate AMPK signalling similar to metformin's mechanism. At your current fasting glucose of {glucose} mg/dL, clinical trials report 15–20% reductions achievable over 4–6 weeks of consistent use.",
+    "dosage": "30 ml fresh juice daily",
+    "timing": "Morning, on empty stomach",
+    "caution": "May cause hypoglycaemia if combined with glucose-lowering medication",
+    "source": "Momordica charantia clinical pharmacology reviews",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk"
+      ],
+      "glucose_center": 160,
+      "glucose_sigma": 45,
+      "hba1c_center": 7.5,
+      "hba1c_sigma": 1.5,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "methi",
+    "icon": "🟡",
+    "name": "Fenugreek (Methi)",
+    "sanskrit": "Trigonella foenum-graecum",
+    "benefit": "Slows glucose absorption via soluble fibre and 4-OH-isoleucine",
+    "description_template": "4-hydroxy isoleucine stimulates insulin secretion while soluble fibre slows carbohydrate digestion. Well suited to your fasting glucose of {glucose} mg/dL, particularly for blunting post-meal rises.",
+    "dosage": "1 tsp seeds soaked overnight",
+    "timing": "Morning — drink the soaking water and seeds",
+    "caution": "Avoid high doses in the first trimester of pregnancy",
+    "source": "Trigonella foenum-graecum RCTs, diabetes nutrition literature",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk",
+        "low_risk"
+      ],
+      "glucose_center": 130,
+      "glucose_sigma": 40,
+      "hba1c_center": 6.5,
+      "hba1c_sigma": 1.2,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "amla",
+    "icon": "🟠",
+    "name": "Indian Gooseberry (Amla)",
+    "sanskrit": "Emblica officinalis",
+    "benefit": "Protects pancreatic beta cells from oxidative glucose-toxicity damage",
+    "description_template": "Chromium content enhances insulin signalling while antioxidants shield beta cells from oxidative stress. At {hba1c}% HbA1c this supportive, protective action complements primary glucose-lowering herbs.",
+    "dosage": "20 ml fresh juice",
+    "timing": "Morning",
+    "caution": "May potentiate blood-thinning medication",
+    "source": "Emblica officinalis antioxidant and beta-cell studies",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk",
+        "low_risk"
+      ],
+      "glucose_center": 140,
+      "glucose_sigma": 55,
+      "hba1c_center": 6.8,
+      "hba1c_sigma": 1.4,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "cinnamon",
+    "icon": "🟤",
+    "name": "Cinnamon (Dalchini)",
+    "sanskrit": "Cinnamomum verum",
+    "benefit": "Type-A polymers activate insulin receptor kinase activity",
+    "description_template": "Meta-analyses report 0.3–0.5% HbA1c reductions with regular use — a meaningful complement at your current {hba1c}% level, and safe for long-term preventive use regardless of risk category.",
+    "dosage": "½ tsp Ceylon cinnamon in warm water",
+    "timing": "Morning, before breakfast",
+    "caution": "Use Ceylon (true) cinnamon only — Cassia variety carries coumarin liver-toxicity risk in high doses",
+    "source": "Cinnamomum verum meta-analyses, diabetes adjunct therapy reviews",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk",
+        "low_risk"
+      ],
+      "glucose_center": 115,
+      "glucose_sigma": 60,
+      "hba1c_center": 6.0,
+      "hba1c_sigma": 1.5,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "turmeric",
+    "icon": "💛",
+    "name": "Turmeric (Haldi)",
+    "sanskrit": "Curcuma longa",
+    "benefit": "Curcumin suppresses NF-κB inflammatory pathways driving insulin resistance",
+    "description_template": "One randomised trial recorded a 16× lower pre-diabetes conversion rate versus placebo. Particularly relevant given a BMI of {bmi}, since adipose inflammation is a major driver of insulin resistance.",
+    "dosage": "500 mg curcumin + 5 mg piperine",
+    "timing": "With meals",
+    "caution": "Discontinue 2 weeks before any planned surgery (mild anticoagulant effect)",
+    "source": "Curcuma longa NF-κB / pre-diabetes prevention RCT",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk"
+      ],
+      "glucose_center": 145,
+      "glucose_sigma": 50,
+      "hba1c_center": 6.8,
+      "hba1c_sigma": 1.3,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "gurmar",
+    "icon": "🫚",
+    "name": "Gurmar",
+    "sanskrit": "Gymnema sylvestre",
+    "benefit": "Blocks intestinal glucose transporters, literally the “sugar destroyer”",
+    "description_template": "Gymnemic acids competitively block intestinal sugar transporters and some evidence suggests long-term use may support beta-cell regeneration — a meaningful option at glucose levels of {glucose} mg/dL.",
+    "dosage": "400 mg standardised extract",
+    "timing": "30 minutes before meals",
+    "caution": "Monitor glucose closely if combined with insulin or sulfonylureas — additive hypoglycaemia risk",
+    "source": "Gymnema sylvestre pharmacology reviews",
+    "tags": {
+      "risk": [
+        "high_risk"
+      ],
+      "glucose_center": 180,
+      "glucose_sigma": 40,
+      "hba1c_center": 7.8,
+      "hba1c_sigma": 1.2,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "tulsi",
+    "icon": "🌿",
+    "name": "Holy Basil (Tulsi)",
+    "sanskrit": "Ocimum sanctum",
+    "benefit": "Reduces stress-driven cortisol spikes that elevate fasting glucose",
+    "description_template": "Eugenol inhibits alpha-glucosidase, slowing carbohydrate digestion, while adaptogenic compounds lower cortisol — useful preventive support at a lower-risk glucose reading of {glucose} mg/dL.",
+    "dosage": "2 cups tulsi tea daily",
+    "timing": "Morning and evening",
+    "caution": "May mildly slow blood clotting — caution before surgery or with anticoagulants",
+    "source": "Ocimum sanctum adaptogen and alpha-glucosidase studies",
+    "tags": {
+      "risk": [
+        "low_risk",
+        "moderate_risk"
+      ],
+      "glucose_center": 100,
+      "glucose_sigma": 35,
+      "hba1c_center": 5.5,
+      "hba1c_sigma": 0.8,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "triphala",
+    "icon": "🏺",
+    "name": "Triphala Churna",
+    "sanskrit": "Three-fruit blend",
+    "benefit": "Supports gut microbiome balance relevant to insulin regulation",
+    "description_template": "Reduces oxidative stress and supports a gut microbiome profile increasingly linked to insulin sensitivity — a gentle daily foundation regardless of current glucose ({glucose} mg/dL).",
+    "dosage": "1 tsp in warm water",
+    "timing": "Before bed",
+    "caution": "May cause loose stools initially — start with a half dose",
+    "source": "Triphala gut-microbiome and metabolic studies",
+    "tags": {
+      "risk": [
+        "low_risk",
+        "moderate_risk"
+      ],
+      "glucose_center": 110,
+      "glucose_sigma": 45,
+      "hba1c_center": 5.8,
+      "hba1c_sigma": 1.0,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "aloe",
+    "icon": "🌱",
+    "name": "Aloe Vera",
+    "sanskrit": "Aloe barbadensis",
+    "benefit": "Phytosterols lower fasting glucose and triglycerides",
+    "description_template": "Multiple clinical trials report lowered fasting blood glucose and triglycerides. A gentle daily option complementing your current {glucose} mg/dL reading.",
+    "dosage": "2 tbsp inner leaf gel before meals",
+    "timing": "Three times daily, before meals",
+    "caution": "Use inner gel only — outer leaf latex is a strong laxative",
+    "source": "Aloe barbadensis fasting-glucose clinical trials",
+    "tags": {
+      "risk": [
+        "low_risk",
+        "moderate_risk"
+      ],
+      "glucose_center": 105,
+      "glucose_sigma": 40,
+      "hba1c_center": 5.6,
+      "hba1c_sigma": 0.9,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "neem",
+    "icon": "🍃",
+    "name": "Neem",
+    "sanskrit": "Azadirachta indica",
+    "benefit": "Bitter glycosides improve peripheral insulin sensitivity",
+    "description_template": "Nimbidin and related bitter glycosides have been shown to improve peripheral glucose uptake — a strong adjunct given a fasting glucose of {glucose} mg/dL.",
+    "dosage": "5–10 fresh leaves chewed, or 500 mg extract",
+    "timing": "Morning, empty stomach",
+    "caution": "Avoid during pregnancy and while trying to conceive",
+    "source": "Azadirachta indica insulin-sensitivity studies",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk"
+      ],
+      "glucose_center": 170,
+      "glucose_sigma": 45,
+      "hba1c_center": 7.6,
+      "hba1c_sigma": 1.3,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "jamun",
+    "icon": "🫓",
+    "name": "Jamun Seed (Black Plum)",
+    "sanskrit": "Syzygium cumini",
+    "benefit": "Jamboline and jambosine slow starch-to-sugar conversion",
+    "description_template": "Jamboline is believed to slow the conversion of starch to sugar in the body, a targeted action at your HbA1c of {hba1c}%.",
+    "dosage": "1–2 g dried seed powder",
+    "timing": "Morning, with warm water",
+    "caution": "Space at least 2 hours from other medications to avoid absorption interference",
+    "source": "Syzygium cumini seed pharmacology",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk"
+      ],
+      "glucose_center": 150,
+      "glucose_sigma": 45,
+      "hba1c_center": 7.2,
+      "hba1c_sigma": 1.3,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "ashwagandha",
+    "icon": "🌰",
+    "name": "Ashwagandha",
+    "sanskrit": "Withania somnifera",
+    "benefit": "Lowers cortisol-driven insulin resistance and supports metabolic stress recovery",
+    "description_template": "By lowering cortisol, Ashwagandha addresses stress-mediated insulin resistance — a useful complementary approach alongside primary glucose-lowering herbs at {glucose} mg/dL.",
+    "dosage": "300–500 mg root extract",
+    "timing": "Evening",
+    "caution": "Avoid with autoimmune thyroid conditions unless supervised",
+    "source": "Withania somnifera cortisol and metabolic studies",
+    "tags": {
+      "risk": [
+        "moderate_risk",
+        "low_risk"
+      ],
+      "glucose_center": 120,
+      "glucose_sigma": 45,
+      "hba1c_center": 6.2,
+      "hba1c_sigma": 1.1,
+      "diet": [
+        "any"
+      ]
+    }
+  }
+]

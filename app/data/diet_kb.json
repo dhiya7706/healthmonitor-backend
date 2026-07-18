@@ -1,0 +1,341 @@
+[
+  {
+    "id": "veg_plate",
+    "icon": "🥦",
+    "tag": "eat",
+    "title": "Non-starchy vegetables",
+    "text_template": "Fill half your plate with spinach, bitter gourd, broccoli and methi leaves. Glycaemic index below 20 — minimal impact on your {glucose} mg/dL fasting reading.",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk",
+        "low_risk"
+      ],
+      "glucose_center": 150,
+      "glucose_sigma": 60,
+      "bmi_center": 28,
+      "bmi_sigma": 8,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "millets",
+    "icon": "🌾",
+    "tag": "eat",
+    "title": "Millets (replace white rice)",
+    "title_veg": "Millets (replace white rice)",
+    "title_non_veg": "Millets + lean protein",
+    "text_template": "Replace white rice (GI 72) with bajra (GI 54), jowar or ragi. Meaningfully slower absorption given your current {glucose} mg/dL reading.",
+    "text_template_non_veg": "Pair millets (GI ~54) with grilled fish or eggs for a slower, protein-buffered glucose rise — relevant at {glucose} mg/dL.",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk",
+        "low_risk"
+      ],
+      "glucose_center": 150,
+      "glucose_sigma": 55,
+      "bmi_center": 28,
+      "bmi_sigma": 8,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "nuts",
+    "icon": "🥜",
+    "tag": "eat",
+    "title": "Nuts and seeds",
+    "text_template": "30g of almonds or walnuts mid-morning. Omega-3 and magnesium improve insulin sensitivity, with a glycaemic index near 0 — safe regardless of your {glucose} mg/dL level.",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk",
+        "low_risk"
+      ],
+      "glucose_center": 140,
+      "glucose_sigma": 70,
+      "bmi_center": 27,
+      "bmi_sigma": 7,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "water",
+    "icon": "💧",
+    "tag": "eat",
+    "title": "Warm water — 3 litres daily",
+    "text_template": "Supports kidney glucose excretion. Taken 30 minutes before meals it also slows gastric emptying — particularly useful at {glucose} mg/dL.",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk",
+        "low_risk"
+      ],
+      "glucose_center": 150,
+      "glucose_sigma": 80,
+      "bmi_center": 28,
+      "bmi_sigma": 10,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "timing",
+    "icon": "⏰",
+    "tag": "eat",
+    "title": "Fixed meal timing",
+    "text_template": "Eat at consistent times each day. Breakfast before 9 AM is associated with significantly lower fasting glucose, relevant at your current {glucose} mg/dL.",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk",
+        "low_risk"
+      ],
+      "glucose_center": 140,
+      "glucose_sigma": 70,
+      "bmi_center": 27,
+      "bmi_sigma": 9,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "protein",
+    "icon": "🫘",
+    "tag": "eat",
+    "title": "Lentils and legumes",
+    "title_veg": "Lentils and legumes",
+    "title_non_veg": "Lean protein (fish, eggs, poultry)",
+    "text_template": "Dals and legumes provide slow-digesting protein and fibre that blunt post-meal glucose spikes at {glucose} mg/dL.",
+    "text_template_non_veg": "Grilled fish, eggs, and skinless poultry provide protein without spiking glucose — useful at {glucose} mg/dL.",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk",
+        "low_risk"
+      ],
+      "glucose_center": 145,
+      "glucose_sigma": 60,
+      "bmi_center": 28,
+      "bmi_sigma": 8,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "probiotic",
+    "icon": "🥛",
+    "tag": "eat",
+    "title": "Low-fat curd / buttermilk",
+    "text_template": "Probiotic dairy (GI ~36) supports gut-microbiome mediated glucose metabolism, a gentle addition at {glucose} mg/dL.",
+    "tags": {
+      "risk": [
+        "moderate_risk",
+        "low_risk"
+      ],
+      "glucose_center": 120,
+      "glucose_sigma": 55,
+      "bmi_center": 26,
+      "bmi_sigma": 7,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "bitter_veg",
+    "icon": "🥒",
+    "tag": "eat",
+    "title": "Bitter vegetables (karela, neem leaves)",
+    "text_template": "Bitter gourd and neem leaves reinforce the same AMPK / insulin-sensitivity pathways as your Ayurvedic remedies — especially relevant at {glucose} mg/dL.",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk"
+      ],
+      "glucose_center": 170,
+      "glucose_sigma": 45,
+      "bmi_center": 28,
+      "bmi_sigma": 8,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "sugar",
+    "icon": "🍬",
+    "tag": "avoid",
+    "title": "Sugar and sweeteners",
+    "text_template": "White sugar, jaggery and honey spike fasting glucose — even one teaspoon before bed can raise next-morning readings 5–10 mg/dL above your current {glucose} mg/dL.",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk",
+        "low_risk"
+      ],
+      "glucose_center": 150,
+      "glucose_sigma": 70,
+      "bmi_center": 28,
+      "bmi_sigma": 9,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "refined_carb",
+    "icon": "🍚",
+    "tag": "avoid",
+    "title": "Refined carbohydrates",
+    "text_template": "White rice (GI 72) and maida (GI 70–85) cause rapid glucose absorption, directly worsening a {glucose} mg/dL reading.",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk"
+      ],
+      "glucose_center": 160,
+      "glucose_sigma": 50,
+      "bmi_center": 29,
+      "bmi_sigma": 8,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "juice",
+    "icon": "🧃",
+    "tag": "avoid",
+    "title": "Fruit juices and soft drinks",
+    "text_template": "A 200ml glass of juice delivers roughly 6 teaspoons of sugar with no fibre, causing an immediate spike from your {glucose} mg/dL baseline.",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk",
+        "low_risk"
+      ],
+      "glucose_center": 150,
+      "glucose_sigma": 70,
+      "bmi_center": 28,
+      "bmi_sigma": 9,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "fried",
+    "icon": "🍟",
+    "tag": "avoid",
+    "title": "Deep-fried foods",
+    "text_template": "Trans fats from deep frying impair insulin receptor function and promote visceral fat gain, compounding a {glucose} mg/dL reading over time.",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk"
+      ],
+      "glucose_center": 155,
+      "glucose_sigma": 50,
+      "bmi_center": 30,
+      "bmi_sigma": 7,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "processed",
+    "icon": "🥫",
+    "tag": "avoid",
+    "title": "Processed and packaged snacks",
+    "text_template": "Hidden sugars and refined starches in packaged snacks are a common hidden driver behind an elevated {glucose} mg/dL reading.",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk"
+      ],
+      "glucose_center": 150,
+      "glucose_sigma": 55,
+      "bmi_center": 29,
+      "bmi_sigma": 8,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "high_gi_fruit",
+    "icon": "🍌",
+    "tag": "limit",
+    "title": "High-GI fruits",
+    "text_template": "Bananas (GI 51) and mangoes should be limited to one small serving, paired with protein, to blunt the rise from your {glucose} mg/dL baseline.",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk",
+        "low_risk"
+      ],
+      "glucose_center": 140,
+      "glucose_sigma": 60,
+      "bmi_center": 27,
+      "bmi_sigma": 8,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "dairy_fat",
+    "icon": "🥛",
+    "tag": "limit",
+    "title": "Full-fat dairy",
+    "title_veg": "Full-fat dairy",
+    "title_non_veg": "Red meat and saturated fats",
+    "text_template": "Choose low-fat curd (GI 36) over full-fat dairy — saturated fat intake is linked to worsening insulin resistance at a BMI of {bmi}.",
+    "text_template_non_veg": "Limit red meat and fried foods, which impair insulin receptor function; choose grilled or steamed preparations instead, relevant at a BMI of {bmi}.",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk"
+      ],
+      "glucose_center": 145,
+      "glucose_sigma": 55,
+      "bmi_center": 30,
+      "bmi_sigma": 6,
+      "diet": [
+        "any"
+      ]
+    }
+  },
+  {
+    "id": "salt",
+    "icon": "🧂",
+    "tag": "limit",
+    "title": "Salt and sodium intake",
+    "text_template": "Excess sodium contributes to elevated blood pressure, which compounds cardiovascular risk alongside a {glucose} mg/dL glucose reading.",
+    "tags": {
+      "risk": [
+        "high_risk",
+        "moderate_risk",
+        "low_risk"
+      ],
+      "glucose_center": 140,
+      "glucose_sigma": 70,
+      "bmi_center": 28,
+      "bmi_sigma": 9,
+      "diet": [
+        "any"
+      ]
+    }
+  }
+]
